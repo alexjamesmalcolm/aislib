@@ -71,7 +71,7 @@ outgoing channel to receive message payloads (and types). There is also a second
 channel where you receive the sentences that the router failed to recognize for any reason
 (e.g bad checksum or out of order multi-span message). It is useful for debugging.
 
-So in sort you send AIS sentences into the router and get tuples with AIS message type and
+So in short you send AIS sentences into the router and get tuples with AIS message type and
 payload.
 
 You should switch on the message type to the proper decoding function.
@@ -84,4 +84,4 @@ Check `example.go` to understand how the router and decoding function works.
 
 # License
 
-Check `LICENSE` file. In sort it is GPL version 3 or greater.
+Check `LICENSE` file. In short it is GPL version 3 or greater.
